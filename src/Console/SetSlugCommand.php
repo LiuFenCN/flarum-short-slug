@@ -5,8 +5,8 @@
  *
  * Copyright (c) LiuFenCN
  *
- * Licensed under the GNU Affero General Public License v3.0 or later.
- * See the LICENSE file distributed with this package.
+ * Licensed under the LiuFenCN NonCommercial Attribution License 1.0.
+ * See the LICENSE and NOTICE files distributed with this package.
  */
 
 namespace LiuFenCN\ShortSlug\Console;

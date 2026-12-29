@@ -102,12 +102,18 @@ with a hand-written slug — is pushed back to `/d/{id}`.
 
 ## License
 
-`AGPL-3.0-or-later` — see [LICENSE](LICENSE).
+**LiuFenCN NonCommercial Attribution License 1.0** — see [LICENSE](LICENSE), [NOTICE](NOTICE), and [COMMERCIAL.md](COMMERCIAL.md).
 
-You are free to use, modify and self-host this extension, including commercially,
-as long as any modified version you make available to others — including as a
-network service — is released under the same license. If you need to ship a
-modified, closed-source version, contact the author for a commercial license.
+Noncommercial use is free of charge, provided that the repository, author and
+contact information are displayed in the product UI / About page. Commercial
+use requires prior written authorization from the author.
+
+- Repository: <https://github.com/LiuFenCN/flarum-short-slug>
+- Author: LiuFenCN（六六）
+- Contact: 792818521@qq.com
+
+Versions released before 2026-12-30 remain under GNU AGPL-3.0-or-later; see
+[LICENSE-CHANGE.md](LICENSE-CHANGE.md).
 
 ---
 
@@ -124,8 +130,13 @@ slug 清空，因此链接只剩数字 ID。**不修改任何核心或 vendor �
 需要个别讨论保留可读地址时，用 `php flarum short-slug:set <ID> <slug>` 单独设置，
 或在后台关闭「允许自定义 slug」以强制全站使用 `/d/{id}`。
 
-许可为 `AGPL-3.0-or-later`：可自由使用、修改、商用；但若你修改后对外提供服务，
-必须以相同许可开源你的改动。需要闭源商用请联系作者获取商业授权。
+许可为 **LiuFenCN NonCommercial Attribution License 1.0**（基于 PolyForm Noncommercial 1.0.0 + Additional Attribution Terms）：非商业用途免费；分发副本及产品界面 / 关于页必须展示仓库、作者和联系方式；商业用途需事先取得作者书面授权。完整条款见 `LICENSE`，商业授权见 `COMMERCIAL.md`。
+
+- 仓库：<https://github.com/LiuFenCN/flarum-short-slug>
+- 作者：LiuFenCN（六六）
+- 联系：792818521@qq.com
+
+2026-12-30 之前已发布的版本仍按原 GNU AGPL-3.0-or-later 授权，详见 `LICENSE-CHANGE.md`。
 
 ---
 

@@ -10,7 +10,7 @@
         "short-url"
     ],
     "type": "flarum-extension",
-    "license": "AGPL-3.0-or-later",
+    "license": "proprietary",
     "support": {
         "issues": "https://github.com/LiuFenCN/flarum-short-slug/issues",
         "source": "https://github.com/LiuFenCN/flarum-short-slug"
